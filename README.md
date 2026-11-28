@@ -73,6 +73,6 @@ The main purpose of this project is to practice **mobile UI design and e-commerc
 
 ## View My Figma Prototype
 
-[Click here to explore Cake Delight](https://www.figma.com/proto/CdRlSI0sZ49WELLTFnbQNP/Untitled?t=Bg8clMHMlSyR0Y1C-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&node-id=124-2&starting-point-node-id=124%3A2)
+[Click here to explore](https://www.figma.com/proto/CdRlSI0sZ49WELLTFnbQNP/Untitled?t=Bg8clMHMlSyR0Y1C-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&node-id=124-2&starting-point-node-id=124%3A2)
 
 ---
